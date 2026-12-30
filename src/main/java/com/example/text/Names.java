@@ -10,6 +10,6 @@ public final class Names {
     }
 
     public static String initials(String first, String last) {
-        return "" + first.charAt(0) + last.charAt(0);
+        return String.valueOf(first.charAt(0)) + last.charAt(0);
     }
 }
