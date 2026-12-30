@@ -9,7 +9,8 @@ public final class Names {
         return Character.toUpperCase(name.charAt(0)) + name.substring(1);
     }
 
-    public static String initials(String first, String last) {
+    public static String initials(String first, String last)
+    {
         return "" + first.charAt(0) + last.charAt(0);
     }
 }
