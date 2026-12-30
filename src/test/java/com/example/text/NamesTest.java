@@ -15,4 +15,9 @@ class NamesTest {
     void initials() {
         assertEquals("AL", Names.initials("Ada", "Lovelace"));
     }
+
+@Test
+void alreadyCapital() {
+    assertEquals("Bob", Names.capitalize("Bob"));
+}
 }
