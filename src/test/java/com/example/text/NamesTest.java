@@ -15,4 +15,10 @@ class NamesTest {
     void initials() {
         assertEquals("AL", Names.initials("Ada", "Lovelace"));
     }
+
+@Test
+void nullAndEmpty() {
+    assertEquals(null, Names.capitalize(null));
+    assertEquals("", Names.capitalize(""));
+}
 }
